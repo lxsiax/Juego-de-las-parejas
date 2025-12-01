@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de las parejas</title>
+    <link href="css/index.css" rel="stylesheet">
+</head>
+<body>
+    <h1 align="center">EL JUEGO DE LAS PAREJAS</h1>
+    <h2 align="center">Selecciona el modo de juego: </h2>
+    <br>
+    <button type="button" id="facil" style="display: block; margin: 0 auto;">Fácil (4×4)</button><br>
+    <button type="button" id="medio" style="display: block; margin: 0 auto;">Medio (6*6)</button><br>
+    <button type="button" id="dificil" style="display: block; margin: 0 auto;">Experto (8×8)</button>
+    <script>
+        document.getElementById("facil").addEventListener("click", function(){
+            window.open('facil.html', '_self');
+        });
+        document.getElementById("medio").addEventListener("click", function(){
+            window.open('medio.html', '_self');
+        });
+        document.getElementById("dificil").addEventListener("click", function(){
+            window.open('dificil.html', '_self');
+        });
+    </script>
+</body>
+</html>
